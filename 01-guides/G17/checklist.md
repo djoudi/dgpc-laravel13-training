@@ -1,0 +1,13 @@
+# Recette de production — GESTOCK
+- [ ] Versions PHP et PostgreSQL validées
+- [ ] Tests CI réussis et release approuvée
+- [ ] APP_DEBUG=false et secrets hors Git
+- [ ] TLS valide, proxy de confiance restreint
+- [ ] Racine Nginx public/ et droits minimaux
+- [ ] Rôle DB applicatif sans DDL
+- [ ] Sauvegarde chiffrée et restauration testée
+- [ ] Migrations compatibles avec rollback
+- [ ] Workers supervisés, retry_after > timeout
+- [ ] Scheduler unique et journalisé
+- [ ] Tests métier et autorisations après publication
+- [ ] Responsable, date, release et preuves consignés

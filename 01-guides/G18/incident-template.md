@@ -1,0 +1,12 @@
+# Rapport d’incident — GESTOCK
+- Identifiant / responsable / gravité :
+- Début / détection / rétablissement (avec fuseau) :
+- Version / périmètre / impact métier :
+- Mesures de confinement et approbation :
+- Chronologie et preuves expurgées :
+- Hypothèses / tests / résultats :
+- Cause confirmée ou encore inconnue :
+- Rétablissement et validation métier :
+- Vérification des mouvements en double ou manquants :
+- Actions préventives / responsables / échéances :
+- Validation de clôture :

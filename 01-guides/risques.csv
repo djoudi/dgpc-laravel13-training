@@ -1,0 +1,5 @@
+﻿ID;Risque;Probabilité;Impact;Action;Responsable
+R01;Retard moteur;Haute;Fort;Prioriser socle;
+R02;Réseau indisponible;Moyenne;Fort;Démo locale;
+R03;Conflits Git;Moyenne;Moyen;Branches courtes;
+R04;Stock incohérent;Moyenne;Fort;Transactions et tests;

@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@source "../views";
+@source "../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php";
+@theme { --color-brand: #0f172a; }

@@ -1,0 +1,2 @@
+# /etc/cron.d/gestock (root-owned); single scheduler node
+* * * * * www-data cd /srv/gestock/current && /usr/bin/php artisan schedule:run >> /srv/gestock/current/storage/logs/scheduler.log 2>&1

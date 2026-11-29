@@ -1,0 +1,10 @@
+﻿ID;Priorité;Story;Critère;Jour;Responsable;Statut
+US01;Must;Gérer articles;SKU unique;2;;Todo
+US02;Must;Gérer dépôts;Code unique;2;;Todo
+US03;Must;Entrée;Solde et journal atomiques;3;;Todo
+US04;Must;Sortie;Stock négatif refusé;3;;Todo
+US05;Must;Autorisation;Dépôt interdit refusé;4;;Todo
+US06;Should;Inventaire;Écart approuvé;4;;Todo
+US07;Should;Dashboard;Indicateurs par périmètre;4;;Todo
+US08;Could;Extension groupe;Scénario spécifique testé;4;;Todo
+US09;Must;Recette;Tests critiques documentés;5;;Todo

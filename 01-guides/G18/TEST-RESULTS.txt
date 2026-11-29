@@ -1,0 +1,2 @@
+bash -n: PASS
+Local smoke execution: completed; service availability not validated (container).

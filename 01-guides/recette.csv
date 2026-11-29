@@ -1,0 +1,6 @@
+ID;Scenario;Attendu;Statut
+BR01;Sortie excessive;Refus et solde intact;Non execute
+BR02;Rejeu identique;Une seule ecriture;Non execute
+BR03;Conflit de cle;Refus;Non execute
+SEC01;Depot hors perimetre;Acces refuse;Non execute
+CON01;Deux sorties concurrentes;Une seule acceptee;Non execute

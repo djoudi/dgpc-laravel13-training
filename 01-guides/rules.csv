@@ -1,0 +1,11 @@
+ID;Rule;Acceptance
+BR01;SKU unique;Duplicate rejected
+BR02;Positive quantity;Zero rejected
+BR03;Nonnegative balance;Overdraw rejected
+BR04;Atomic transfer;Both legs or neither
+BR05;Posted immutable;Reversal linked
+BR06;Idempotence;Duplicate request no extra movement
+BR07;Warehouse scope;Unauthorized access rejected
+BR08;FEFO;Expired lots excluded
+BR09;Serial tracking;One active assignment
+BR10;Inventory;Approved adjustment with reason

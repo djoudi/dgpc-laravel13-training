@@ -1,0 +1,3 @@
+linear: median 4.444 ms; 200 hits; 10 repetitions
+indexed: median 0.007 ms; 200 hits; 10 repetitions
+Index construction excluded; memory trade-off not measured.
